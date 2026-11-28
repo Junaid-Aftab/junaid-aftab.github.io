@@ -257,6 +257,18 @@ Exam 3 Review<br>
         Review for Exam 2
       </td>
     </tr>
+    
+    
+    <tr>
+      <td>11</td>
+      <td>
+        Diagonalization
+      </td>
+      <td>
+       Eigenvalues and Eigenvectors
+      </td>
+    </tr>
+    
   </tbody>
 </table>
 
